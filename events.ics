@@ -45,7 +45,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:20270112-6@studioa-enrollment
 SUMMARY:iOS Expert + Mac Specialist 檢定 中區上午場
-LOCATION:台中專案辦公室
+LOCATION:台中市北區進化北路 238 號 8 樓之 1（WORK HUB 智能商務空間－台中世基 B 館）
 DTSTART;TZID=Asia/Taipei:20270112T100000
 DTEND;TZID=Asia/Taipei:20270112T120000
 END:VEVENT
