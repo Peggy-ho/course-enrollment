@@ -1163,7 +1163,8 @@
         name: '客服入門',
         audience: '需通過新人考核 M1',
         sessions: [
-          { id: '1/28', date: '1/28', dow: '四', time: '14:00–16:00', loc: '', y: 2027 }
+          { id: '1/28', date: '1/28', dow: '四', time: '14:00–16:00', loc: '', y: 2027 },
+          { id: '2/25', date: '2/25', dow: '四', time: '14:00–16:00', loc: '', y: 2027 }
         ]
       },
       {
@@ -1171,7 +1172,8 @@
         name: '維修收取件',
         audience: '需通過新人考核 M2',
         sessions: [
-          { id: '1/29', date: '1/29', dow: '五', time: '14:00–16:00', loc: '', y: 2027 }
+          { id: '1/29', date: '1/29', dow: '五', time: '14:00–16:00', loc: '', y: 2027 },
+          { id: '2/26', date: '2/26', dow: '五', time: '14:00–16:00', loc: '', y: 2027 }
         ]
       },
       {
@@ -1179,7 +1181,16 @@
         name: 'Mac 銷售技巧',
         audience: '需通過 iOS 銷售技巧（兩天課程）',
         sessions: [
-          { id: '1/25', date: '1/25–1/26', dow: '一、二', time: '10:30–15:30', loc: '', y: 2027 }
+          { id: '1/25', date: '1/25–1/26', dow: '一、二', time: '10:30–15:30', loc: '', y: 2027 },
+          { id: '2/22', date: '2/22–2/23', dow: '一、二', time: '10:30–15:30', loc: '', y: 2027 }
+        ]
+      },
+      {
+        id: 'ios-sales', category: 'in-service',
+        name: 'iOS 銷售技巧',
+        audience: '需通過新人考核 M3（兩天課程）',
+        sessions: [
+          { id: '2/24', date: '2/24–2/25', dow: '三、四', time: '10:30–15:30', loc: '', y: 2027 }
         ]
       }
     ];
@@ -1879,6 +1890,15 @@
       { date: '2027-01-21', name: '新人到職 Day 4（晚上場）', time: '17:00–22:00' },
       { date: '2027-01-22', name: '新人到職 Day 5（晚上場）', time: '17:00–19:00' },
       { date: '2027-01-26', name: 'Mac 銷售技巧 Day 2', time: '10:30–15:30', cat: 'in-service', regCid: 'mac-sales', regSid: '1/25' },
+      // 2 月（2027）
+      { date: '2027-02-15', name: '新人到職 Day 1', time: '10:30–15:30' },
+      { date: '2027-02-16', name: '新人到職 Day 2', time: '10:30–15:30' },
+      { date: '2027-02-17', name: '新人到職 Day 3', time: '10:30–15:30' },
+      { date: '2027-02-18', name: '新人考核 / 晉升考核 – 筆試', time: '10:00–11:00' },
+      { date: '2027-02-18', name: '新人到職 Day 4', time: '10:30–15:30' },
+      { date: '2027-02-22', name: '新人到職 Day 5', time: '10:30–12:30' },
+      { date: '2027-02-23', name: 'Mac 銷售技巧 Day 2', time: '10:30–15:30', cat: 'in-service', regCid: 'mac-sales', regSid: '2/22' },
+      { date: '2027-02-25', name: 'iOS 銷售技巧 Day 2', time: '10:30–15:30', cat: 'in-service', regCid: 'ios-sales', regSid: '2/24' },
     ];
 
     // ── 日曆渲染 ──
@@ -1907,7 +1927,7 @@
       });
 
       view.innerHTML = '';
-      [[2026, 12], [2027, 1]].forEach(([y, m]) => {
+      [[2027, 1], [2027, 2]].forEach(([y, m]) => {
         const lastDay = new Date(y, m, 0);
 
         // 找到包含1日的那週的週一
