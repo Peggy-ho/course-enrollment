@@ -1392,7 +1392,7 @@
     // 沿用 08/28 的人工排除：Zoe(SA3039)／Joyce(SA3133) 服務禮儀影片欄空白但年資較長，
     //   疑為舊制未回填，待 Peggy 另外確認前暫不列入。
     //
-    // 2026/12/31 版：12 月課程回寫後重算；12 月考核成績尚未回寫，統整後要再更新一次。
+    // 2026/12/31 版：12 月課程與考核成績（12/17）回寫後重算；考核分數未達 80 視為未通過。
     //   主檔區域名稱已改為「校園_北區／中區／南區／桃竹區」，本名單一律顯示為「校園店」。
     const RECOMMENDATIONS = {
       courseRec: {
@@ -1402,7 +1402,9 @@
             course: "客服入門",
             category: 'in-service',
             people: [
+              { region: "中區", store: "台中中科", id: 'SA3399', name: "Yuna" },
               { region: "中區", store: "台中金典", id: 'SA3414', name: "Albee" },
+              { region: "中區", store: "台中豐原", id: 'SA3413', name: "Ivan" },
             ]
           },
           {
@@ -1410,7 +1412,9 @@
             category: 'in-service',
             people: [
               { region: "北二區", store: "永和", id: 'SA3469', name: "Jamie" },
+              { region: "北二區", store: "新西門", id: 'SA3358', name: "Hana" },
               { region: "南區", store: "高雄三多", id: 'SA3237', name: "Jerry" },
+              { region: "校園店", store: "清華大學", id: 'SA3360', name: "Alice" },
             ]
           },
           {
@@ -1498,7 +1502,6 @@
               { region: "北二區", store: "新店裕隆城", id: 'SA3418', name: "Jiya" },
               { region: "北二區", store: "新店裕隆城", id: 'SA3425', name: "Jessica" },
               { region: "南區", store: "大立", id: 'SA3427', name: "Sarah" },
-              { region: "南區", store: "大億西門", id: 'SA3476', name: "Amber" },
               { region: "南區", store: "高雄三多", id: 'SA3431', name: "Andy" },
               { region: "南區", store: "高雄三多", id: 'SA3430', name: "Jason" },
               { region: "南區", store: "高雄岡山", id: 'SA3404', name: "Lun" },
@@ -1539,7 +1542,6 @@
               { region: "北二區", store: "新店裕隆城", id: 'SA3418', name: "Jiya" },
               { region: "北二區", store: "新店裕隆城", id: 'SA3425', name: "Jessica" },
               { region: "南區", store: "大立", id: 'SA3427', name: "Sarah" },
-              { region: "南區", store: "大億西門", id: 'SA3476', name: "Amber" },
               { region: "南區", store: "高雄三多", id: 'SA3431', name: "Andy" },
               { region: "南區", store: "高雄三多", id: 'SA3430', name: "Jason" },
               { region: "南區", store: "高雄岡山", id: 'SA3404', name: "Lun" },
@@ -1589,7 +1591,6 @@
               { region: "南區", store: "大立", id: 'SA3427', name: "Sarah" },
               { region: "南區", store: "大立", id: 'SA251', name: "Aaron" },
               { region: "南區", store: "大億西門", id: 'SA3081', name: "Skylar" },
-              { region: "南區", store: "大億西門", id: 'SA3476', name: "Amber" },
               { region: "南區", store: "高雄三多", id: 'SA3431', name: "Andy" },
               { region: "南區", store: "高雄三多", id: 'SA3430', name: "Jason" },
               { region: "南區", store: "高雄岡山", id: 'SA3404', name: "Lun" },
@@ -1612,34 +1613,28 @@
           {
             course: "法治教育影片", note: 'M3 前完成', color: VIDEO_COLOR,
             people: [
-              { region: "北一區", store: "阿波羅", id: 'SA3415', name: "Kiki" },
-              { region: "北二區", store: "永和", id: 'SA3469', name: "Jamie" },
-              { region: "北二區", store: "板橋遠百", id: 'SA3407', name: "Ruby" },
-              { region: "北二區", store: "新店裕隆城", id: 'SA3406', name: "Audrey" },
+              { region: "中區", store: "台中金典", id: 'SA3414', name: "Albee" },
+              { region: "北二區", store: "新西門", id: 'SA3358', name: "Hana" },
               { region: "南區", store: "大億西門", id: 'SA3366', name: "Leon" },
-              { region: "桃竹區", store: "桃園台茂", id: 'SA3368', name: "Janice" },
+              { region: "校園店", store: "成功大學", id: 'SA3400', name: "Sabrina" },
             ]
           },
           {
             course: "職場安全影片（緊急異常）", note: 'M3 前完成', color: VIDEO_COLOR,
             people: [
-              { region: "北一區", store: "阿波羅", id: 'SA3415', name: "Kiki" },
-              { region: "北二區", store: "永和", id: 'SA3469', name: "Jamie" },
-              { region: "北二區", store: "板橋遠百", id: 'SA3407', name: "Ruby" },
-              { region: "北二區", store: "新店裕隆城", id: 'SA3406', name: "Audrey" },
+              { region: "中區", store: "台中金典", id: 'SA3414', name: "Albee" },
+              { region: "北二區", store: "新西門", id: 'SA3358', name: "Hana" },
               { region: "南區", store: "大億西門", id: 'SA3366', name: "Leon" },
-              { region: "桃竹區", store: "桃園台茂", id: 'SA3368', name: "Janice" },
+              { region: "校園店", store: "成功大學", id: 'SA3400', name: "Sabrina" },
             ]
           },
           {
             course: "資料移轉影片", note: 'M3 前完成', color: VIDEO_COLOR,
             people: [
-              { region: "北一區", store: "阿波羅", id: 'SA3415', name: "Kiki" },
-              { region: "北一區", store: "微風", id: 'SA3388', name: "Carrie" },
-              { region: "北二區", store: "板橋遠百", id: 'SA3407', name: "Ruby" },
-              { region: "北二區", store: "新店裕隆城", id: 'SA3406', name: "Audrey" },
+              { region: "中區", store: "台中金典", id: 'SA3414', name: "Albee" },
+              { region: "北二區", store: "新西門", id: 'SA3358', name: "Hana" },
               { region: "南區", store: "大億西門", id: 'SA3366', name: "Leon" },
-              { region: "桃竹區", store: "桃園台茂", id: 'SA3368', name: "Janice" },
+              { region: "校園店", store: "成功大學", id: 'SA3400', name: "Sabrina" },
             ]
           },
         ]
