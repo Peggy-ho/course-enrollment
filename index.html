@@ -1391,6 +1391,9 @@
     //   ・離職移出：SA3311、SA3175、SA3379、SA3391
     // 沿用 08/28 的人工排除：Zoe(SA3039)／Joyce(SA3133) 服務禮儀影片欄空白但年資較長，
     //   疑為舊制未回填，待 Peggy 另外確認前暫不列入。
+    //
+    // 2026/12/31 版：12 月課程回寫後重算；12 月考核成績尚未回寫，統整後要再更新一次。
+    //   主檔區域名稱已改為「校園_北區／中區／南區／桃竹區」，本名單一律顯示為「校園店」。
     const RECOMMENDATIONS = {
       courseRec: {
         title: '課程建議名單',
@@ -1400,17 +1403,13 @@
             category: 'in-service',
             people: [
               { region: "中區", store: "台中金典", id: 'SA3414', name: "Albee" },
-              { region: "校園店", store: "清華大學", id: 'SA3360', name: "Alice" },
             ]
           },
           {
             course: "維修收取件",
             category: 'in-service',
             people: [
-              { region: "北一區", store: "阿波羅", id: 'SA3415', name: "Kiki" },
-              { region: "北二區", store: "板橋遠百", id: 'SA3407', name: "Ruby" },
-              { region: "北二區", store: "新店裕隆城", id: 'SA3406', name: "Audrey" },
-              { region: "南區", store: "大億西門", id: 'SA3366', name: "Leon" },
+              { region: "北二區", store: "永和", id: 'SA3469', name: "Jamie" },
               { region: "南區", store: "高雄三多", id: 'SA3237', name: "Jerry" },
             ]
           },
@@ -1443,6 +1442,7 @@
               { region: "桃竹區", store: "竹北遠百", id: 'SA3355', name: "Tony" },
               { region: "桃竹區", store: "苗栗尚順", id: 'SA3324', name: "Hao" },
               { region: "桃竹區", store: "桃園統領", id: 'SA3352', name: "Levi" },
+              { region: "桃竹區", store: "新竹光復", id: 'SA3319', name: "Eric" },
               { region: "桃竹區", store: "新竹遠百", id: 'SA3315', name: "Kelvin" },
               { region: "桃竹區", store: "新竹遠百", id: 'SA3277', name: "Yu-Hung" },
             ]
@@ -1493,13 +1493,12 @@
               { region: "北一區", store: "大葉高島屋", id: 'SA3379', name: "Amy" },
               { region: "北一區", store: "阿波羅", id: 'SA3426', name: "Lilian" },
               { region: "北二區", store: "永和", id: 'SA3417', name: "CQ" },
-              { region: "北二區", store: "永和", id: 'SA3469', name: "Jamie" },
+              { region: "北二區", store: "板橋誠品", id: 'SA3479', name: "Jensen" },
               { region: "北二區", store: "新西門", id: 'SA3470', name: "Sang" },
               { region: "北二區", store: "新店裕隆城", id: 'SA3418', name: "Jiya" },
               { region: "北二區", store: "新店裕隆城", id: 'SA3425', name: "Jessica" },
-              { region: "各區維修中心_工程師", store: "高雄VA Repair", id: 'SA3423', name: "Tina" },
               { region: "南區", store: "大立", id: 'SA3427', name: "Sarah" },
-              { region: "南區", store: "高雄三多", id: 'SA3445', name: "Emma" },
+              { region: "南區", store: "大億西門", id: 'SA3476', name: "Amber" },
               { region: "南區", store: "高雄三多", id: 'SA3431', name: "Andy" },
               { region: "南區", store: "高雄三多", id: 'SA3430', name: "Jason" },
               { region: "南區", store: "高雄岡山", id: 'SA3404', name: "Lun" },
@@ -1507,7 +1506,7 @@
               { region: "南區", store: "高雄岡山", id: 'SA3466', name: "Ryan" },
               { region: "南區", store: "夢時代", id: 'SA3428', name: "Lin" },
               { region: "南區", store: "夢時代", id: 'SA3442', name: "Eric" },
-              { region: "南區", store: "夢時代", id: 'SA3471', name: "Hank" },
+              { region: "各區維修中心_工程師", store: "高雄VA Repair", id: 'SA3423', name: "Tina" },
               { region: "校園店", store: "中教大學", id: 'SA3378', name: "Harper" },
               { region: "桃竹區", store: "中壢大江", id: 'SA3291', name: "Ginger" },
               { region: "桃竹區", store: "竹北遠百", id: 'SA3383', name: "Kate" },
@@ -1535,15 +1534,12 @@
               { region: "北一區", store: "阿波羅", id: 'SA3426', name: "Lilian" },
               { region: "北一區", store: "阿波羅", id: 'SA3415', name: "Kiki" },
               { region: "北二區", store: "永和", id: 'SA3417', name: "CQ" },
-              { region: "北二區", store: "永和", id: 'SA3469', name: "Jamie" },
+              { region: "北二區", store: "板橋誠品", id: 'SA3479', name: "Jensen" },
               { region: "北二區", store: "新西門", id: 'SA3470', name: "Sang" },
               { region: "北二區", store: "新店裕隆城", id: 'SA3418', name: "Jiya" },
               { region: "北二區", store: "新店裕隆城", id: 'SA3425', name: "Jessica" },
-              { region: "各區維修中心_工程師", store: "高雄VA Repair", id: 'SA3423', name: "Tina" },
-              { region: "各區維修中心_工程師", store: "羅東維修中心", id: 'SA1535', name: "Hugo" },
-              { region: "各區維修中心_前台", store: "士林維修中心", id: 'SA218', name: "Conan" },
               { region: "南區", store: "大立", id: 'SA3427', name: "Sarah" },
-              { region: "南區", store: "高雄三多", id: 'SA3445', name: "Emma" },
+              { region: "南區", store: "大億西門", id: 'SA3476', name: "Amber" },
               { region: "南區", store: "高雄三多", id: 'SA3431', name: "Andy" },
               { region: "南區", store: "高雄三多", id: 'SA3430', name: "Jason" },
               { region: "南區", store: "高雄岡山", id: 'SA3404', name: "Lun" },
@@ -1551,7 +1547,9 @@
               { region: "南區", store: "高雄岡山", id: 'SA3466', name: "Ryan" },
               { region: "南區", store: "夢時代", id: 'SA3428', name: "Lin" },
               { region: "南區", store: "夢時代", id: 'SA3442', name: "Eric" },
-              { region: "南區", store: "夢時代", id: 'SA3471', name: "Hank" },
+              { region: "各區維修中心_前台", store: "士林維修中心", id: 'SA218', name: "Conan" },
+              { region: "各區維修中心_工程師", store: "高雄VA Repair", id: 'SA3423', name: "Tina" },
+              { region: "各區維修中心_工程師", store: "羅東維修中心", id: 'SA1535', name: "Hugo" },
               { region: "校園店", store: "中教大學", id: 'SA3378', name: "Harper" },
               { region: "桃竹區", store: "中壢大江", id: 'SA3291', name: "Ginger" },
               { region: "桃竹區", store: "竹北遠百", id: 'SA3383', name: "Kate" },
@@ -1577,7 +1575,6 @@
               { region: "北一區", store: "阿波羅", id: 'SA3426', name: "Lilian" },
               { region: "北一區", store: "阿波羅", id: 'SA1637', name: "Ernest" },
               { region: "北一區", store: "阿波羅", id: 'SA2115', name: "Dyson" },
-              { region: "北一區", store: "美麗華", id: 'SA3002', name: "Walter" },
               { region: "北一區", store: "美麗華", id: 'SA3346', name: "Allen" },
               { region: "北一區", store: "美麗華", id: 'SA2211', name: "Peggy" },
               { region: "北一區", store: "美麗華", id: 'SA3164', name: "Zoe" },
@@ -1586,16 +1583,13 @@
               { region: "北一區", store: "羅東", id: 'SA3075', name: "Hush" },
               { region: "北一區", store: "羅東", id: 'SA2268', name: "Jack" },
               { region: "北二區", store: "永和", id: 'SA3469', name: "Jamie" },
+              { region: "北二區", store: "板橋誠品", id: 'SA3479', name: "Jensen" },
               { region: "北二區", store: "新西門", id: 'SA3470', name: "Sang" },
               { region: "北二區", store: "新店裕隆城", id: 'SA3425', name: "Jessica" },
-              { region: "各區維修中心_工程師", store: "高雄VA Repair", id: 'SA3423', name: "Tina" },
-              { region: "各區維修中心_工程師", store: "新竹維修中心", id: 'SA3260', name: "Ashley" },
-              { region: "各區維修中心_工程師", store: "羅東維修中心", id: 'SA1535', name: "Hugo" },
-              { region: "各區維修中心_前台", store: "士林維修中心", id: 'SA218', name: "Conan" },
               { region: "南區", store: "大立", id: 'SA3427', name: "Sarah" },
               { region: "南區", store: "大立", id: 'SA251', name: "Aaron" },
               { region: "南區", store: "大億西門", id: 'SA3081', name: "Skylar" },
-              { region: "南區", store: "高雄三多", id: 'SA3445', name: "Emma" },
+              { region: "南區", store: "大億西門", id: 'SA3476', name: "Amber" },
               { region: "南區", store: "高雄三多", id: 'SA3431', name: "Andy" },
               { region: "南區", store: "高雄三多", id: 'SA3430', name: "Jason" },
               { region: "南區", store: "高雄岡山", id: 'SA3404', name: "Lun" },
@@ -1603,12 +1597,15 @@
               { region: "南區", store: "高雄岡山", id: 'SA3466', name: "Ryan" },
               { region: "南區", store: "夢時代", id: 'SA3428', name: "Lin" },
               { region: "南區", store: "夢時代", id: 'SA3442', name: "Eric" },
-              { region: "南區", store: "夢時代", id: 'SA3471', name: "Hank" },
-              { region: "校園店", store: "清華大學", id: 'SA395', name: "Gary" },
+              { region: "各區維修中心_前台", store: "士林維修中心", id: 'SA218', name: "Conan" },
+              { region: "各區維修中心_工程師", store: "高雄VA Repair", id: 'SA3423', name: "Tina" },
+              { region: "各區維修中心_工程師", store: "新竹維修中心", id: 'SA3260', name: "Ashley" },
+              { region: "各區維修中心_工程師", store: "羅東維修中心", id: 'SA1535', name: "Hugo" },
               { region: "桃竹區", store: "桃園台茂", id: 'SA1621', name: "Celine" },
               { region: "桃竹區", store: "桃園台茂", id: 'SA769', name: "Alice" },
               { region: "桃竹區", store: "桃園台茂", id: 'SA3295', name: "Jeremy" },
               { region: "桃竹區", store: "桃園統領", id: 'SA3151', name: "Julie" },
+              { region: "桃竹區", store: "新竹光復", id: 'SA395', name: "Gary" },
             ]
           },
           // M3 前完成組：前置 = M2 已完成且 M3 未完成
@@ -1616,6 +1613,7 @@
             course: "法治教育影片", note: 'M3 前完成', color: VIDEO_COLOR,
             people: [
               { region: "北一區", store: "阿波羅", id: 'SA3415', name: "Kiki" },
+              { region: "北二區", store: "永和", id: 'SA3469', name: "Jamie" },
               { region: "北二區", store: "板橋遠百", id: 'SA3407', name: "Ruby" },
               { region: "北二區", store: "新店裕隆城", id: 'SA3406', name: "Audrey" },
               { region: "南區", store: "大億西門", id: 'SA3366', name: "Leon" },
@@ -1626,6 +1624,7 @@
             course: "職場安全影片（緊急異常）", note: 'M3 前完成', color: VIDEO_COLOR,
             people: [
               { region: "北一區", store: "阿波羅", id: 'SA3415', name: "Kiki" },
+              { region: "北二區", store: "永和", id: 'SA3469', name: "Jamie" },
               { region: "北二區", store: "板橋遠百", id: 'SA3407', name: "Ruby" },
               { region: "北二區", store: "新店裕隆城", id: 'SA3406', name: "Audrey" },
               { region: "南區", store: "大億西門", id: 'SA3366', name: "Leon" },
@@ -1680,16 +1679,17 @@
               { region: "南區", store: "大億西門", id: 'SA3253', name: "Dian", prereq: false },
               { region: "南區", store: "高雄岡山", id: 'SA3202', name: "Wayne", prereq: true },
               { region: "南區", store: "夢時代", id: 'SA3188', name: "Hong", prereq: false },
-              { region: "校園店", store: "成功大學", id: 'SA3019', name: "Feng", prereq: true },
               { region: "校園店", store: "亞洲大學", id: 'SA3084', name: "Jerry", prereq: true },
               { region: "校園店", store: "海洋大學", id: 'SA3234', name: "Sharon", prereq: true },
               { region: "校園店", store: "臺灣大學", id: 'SA3275', name: "Patty", prereq: true },
+              { region: "校園店", store: "成功大學", id: 'SA3019', name: "Feng", prereq: true },
               { region: "桃竹區", store: "中壢大江", id: 'SA3272', name: "Stewart", prereq: true },
               { region: "桃竹區", store: "竹北遠百", id: 'SA3355', name: "Tony", prereq: false },
               { region: "桃竹區", store: "苗栗尚順", id: 'SA3324', name: "Hao", prereq: false },
               { region: "桃竹區", store: "苗栗尚順", id: 'SA3310', name: "Tracy", prereq: true },
               { region: "桃竹區", store: "桃園統領", id: 'SA3352', name: "Levi", prereq: false },
               { region: "桃竹區", store: "桃園統領", id: 'SA3269', name: "Yao-yao", prereq: true },
+              { region: "桃竹區", store: "新竹光復", id: 'SA3319', name: "Eric", prereq: false },
               { region: "桃竹區", store: "新竹遠百", id: 'SA3315', name: "Kelvin", prereq: false },
               { region: "桃竹區", store: "新竹遠百", id: 'SA3277', name: "Yu-Hung", prereq: false },
             ]
@@ -1701,11 +1701,12 @@
             people: [
               { region: "中區", store: "台中精誠", id: 'SA2836', name: "Egg", prereq: true },
               { region: "中區", store: "台中麗寶", id: 'SA2934', name: "Brian", prereq: true },
+              { region: "北一區", store: "士林", id: 'SA3154', name: "Winter", prereq: true },
               { region: "北一區", store: "微風", id: 'SA2391', name: "Nick", prereq: true },
               { region: "校園店", store: "中興大學", id: 'SA3119', name: "Nabi", prereq: true },
               { region: "校園店", store: "亞洲大學", id: 'SA3084', name: "Jerry", prereq: true },
-              { region: "校園店", store: "高師大學", id: 'SA2992', name: "Willson", prereq: true },
               { region: "校園店", store: "逢甲大學", id: 'SA2678', name: "Amber", prereq: true },
+              { region: "校園店", store: "高師大學", id: 'SA2992', name: "Willson", prereq: true },
               { region: "桃竹區", store: "新竹中正", id: 'SA3219', name: "Vicky", prereq: true },
             ]
           },
@@ -1717,7 +1718,7 @@
 
     function renderRecommendations() {
       const view = document.getElementById('recommendView');
-      view.innerHTML = `<p class="rec-notice">以下名單由培訓記錄自動產出（2026/11/30 版本）。</p>`;
+      view.innerHTML = `<p class="rec-notice">以下名單由培訓記錄自動產出（2026/12/31 版本）。</p>`;
 
       Object.entries(RECOMMENDATIONS).forEach(([key, section], idx) => {
         const wrap = document.createElement('div');
