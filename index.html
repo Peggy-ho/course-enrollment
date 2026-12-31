@@ -734,6 +734,10 @@
     .cal-event-cert       { background: #EDE9FE; color: #5B21B6; }
     .cal-event-3pp        { background: #CFFAFE; color: #0E7490; }
     .cal-event-info       { background: #F1F5F9; color: #64748B; }
+    .cal-day-holiday { background: #FEF2F2; }
+    .cal-day-holiday .cal-day-num,
+    .cal-holiday { color: #C0392B; }
+    .cal-holiday { font-size: 12px; font-weight: 600; padding: 2px 0; }
 
     /* ── 建議名單 ── */
     .recommend-view {
@@ -1892,6 +1896,15 @@
       { date: '2027-02-25', name: 'iOS 銷售技巧 Day 2', time: '10:30–15:30', cat: 'in-service', regCid: 'ios-sales', regSid: '2/24' },
     ];
 
+    // 國定假日：只顯示在日曆上，不能報名、不進訂閱行事曆（events.ics）
+    const HOLIDAYS = {
+      '2027-02-04': '春節',
+      '2027-02-05': '除夕',
+      '2027-02-08': '春節',
+      '2027-02-09': '春節補假',
+      '2027-02-10': '春節補假'
+    };
+
     // ── 日曆渲染 ──
     function renderCalendar() {
       const view = document.getElementById('calendarView');
@@ -1963,8 +1976,9 @@
                 ${icsBtn}
               </div>`;
             }).join('');
-            html += `<div class="cal-day${isToday ? ' cal-today' : ''}">
-              <div class="cal-day-num">${day.getDate()}</div>${chips}
+            const holiday = HOLIDAYS[key];
+            html += `<div class="cal-day${isToday ? ' cal-today' : ''}${holiday ? ' cal-day-holiday' : ''}">
+              <div class="cal-day-num">${day.getDate()}</div>${holiday ? `<div class="cal-holiday">${holiday}</div>` : ''}${chips}
             </div>`;
           }
           week.setDate(week.getDate() + 7);
